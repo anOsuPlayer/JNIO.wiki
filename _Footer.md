@@ -1,0 +1,1 @@
+Visit [this](https://docs.oracle.com/javase/8/docs/technotes/guides/jni/spec/jniTOC.html) page in order to learn more about how the JNI works and thus what this whole library is based on.
