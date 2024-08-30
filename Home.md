@@ -1,0 +1,2 @@
+# Welcome to the JNIO Wiki!
+This section of the repository will cover the fundamental elements of the JNIO and will provide a guide, packed with examples, on how to use it. Many of the operations previously done with the JNI API are now much more practical and intuitive thanks to the object oriented nature of this implementation.
